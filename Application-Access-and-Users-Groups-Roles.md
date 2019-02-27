@@ -12,3 +12,7 @@ Roles are created for an application.  Users and Groups can then be assigned rol
 A resource can be created in an application allowing users to be listed in forms.  
 > NOTE: Currently all roles and users/groups that are members of those roles are listed in the resource.  It will be necessary to provide role resources and filtering using specific roles within an application.
 
+[[/images/app-users/users-groups-roles.png|Users Groups and Roles Tables]]
+
+[[images/app-users/users-groups-roles.png]]
+
