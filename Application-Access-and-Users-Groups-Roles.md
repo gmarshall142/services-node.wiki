@@ -14,5 +14,5 @@ A resource can be created in an application allowing users to be listed in forms
 
 [[/images/app-users/users-groups-roles.png|Users Groups and Roles Tables]]
 
-[[images/app-users/users-groups-roles.png]]
+
 
